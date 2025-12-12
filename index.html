@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeFlow - Blood Donation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i> LifeFlow
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#why-donate">Why Donate</a></li>
+            <li><a href="#eligibility">Eligibility</a></li>
+            <li><a href="#donate">Donate Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="login.html" class="admin-link" title="Admin Login"><i class="fas fa-user-shield"></i></a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Donate Blood, <span id="changing-text">Save Lives</span></h1>
+            <p id="quote-text">"The gift of blood is a gift to someone's life."</p>
+            <a href="#donate" class="btn">Register to Donate</a>
+            <!-- React Component Container -->
+            <div id="live-stats" style="margin-top: 2rem;"></div>
+        </div>
+    </section>
+
+    <section id="motivation" class="quote-section">
+        <div class="quote-container">
+            <i class="fas fa-quote-left"></i>
+            <blockquote>Excuses never save a life, Blood Donation does.</blockquote>
+        </div>
+    </section>
+
+    <section id="why-donate" class="info-section">
+        <h2>Benefits of Donating Blood</h2>
+        <p class="section-subtitle">It's not just about saving others; it's good for you too!</p>
+        <div class="cards-container">
+            <div class="card">
+                <i class="fas fa-user-injured"></i>
+                <h3>Save 3 Lives</h3>
+                <p>Your single donation can be separated into red blood cells, plasma, and platelets.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Heart Health</h3>
+                <p>Regular donation helps reduce iron overload, lowering the risk of heart attacks.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-weight"></i>
+                <h3>Calorie Burn</h3>
+                <p>One donation process can burn up to 650 calories.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-notes-medical"></i>
+                <h3>Free Checkup</h3>
+                <p>Get a mini-physical: pulse, blood pressure, body temp, and hemoglobin check.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="eligibility" class="info-section" style="background-color: #f9f9f9;">
+        <h2>Who Can Donate?</h2>
+        <div class="eligibility-list" style="text-align: left; max-width: 800px; margin: 0 auto;">
+            <ul style="list-style: none;">
+                <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: green; margin-right: 10px;"></i> <strong>Age:</strong> You must be between 18 and 65 years old.</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: green; margin-right: 10px;"></i> <strong>Weight:</strong> You must weigh at least 50 kg (110 lbs).</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: green; margin-right: 10px;"></i> <strong>Health:</strong> You must be in good general health and feel well.</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: green; margin-right: 10px;"></i> <strong>Interval:</strong> You can donate whole blood every 56 days.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="donate" class="form-section">
+        <h2>Donor Registration</h2>
+        <form id="donationForm">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="bloodgroup">Blood Group</label>
+                <select id="bloodgroup" required>
+                    <option value="">Select Group</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" id="age" min="18" max="65" required>
+            </div>
+            <button type="submit" class="btn-submit">Register</button>
+        </form>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2025 LifeFlow Blood Donation. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div style="margin-top: 1rem;">
+            <a href="login.html" style="color: #aaa; text-decoration: none; font-size: 0.8rem;">Admin Login</a>
+        </div>
+    </footer>
+
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Babel for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+        // Simple React Component for Live Stats
+        function LiveStats() {
+            const [count, setCount] = React.useState(0);
+
+            React.useEffect(() => {
+                // Fetch real count from our new API
+                fetch('/api/donors')
+                    .then(res => res.json())
+                    .then(data => setCount(data.length))
+                    .catch(err => console.error(err));
+            }, []);
+
+            return (
+                <div style={{
+                    background: 'rgba(255, 255, 255, 0.2)', 
+                    padding: '10px 20px', 
+                    borderRadius: '20px', 
+                    display: 'inline-block',
+                    backdropFilter: 'blur(5px)'
+                }}>
+                    <i className="fas fa-users"></i> <strong>{count}</strong> Heroes Registered
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('live-stats'));
+        root.render(<LiveStats />);
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

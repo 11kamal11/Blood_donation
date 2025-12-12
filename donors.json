@@ -1,0 +1,23 @@
+[
+  {
+    "fullname": "test",
+    "email": "skg@yopmail.com",
+    "bloodgroup": "A-",
+    "age": "22",
+    "date": "2025-12-10T12:40:57.486Z"
+  },
+  {
+    "fullname": "test1",
+    "email": "admin@swiftdealer.com",
+    "bloodgroup": "A+",
+    "age": "21",
+    "date": "2025-12-10T12:45:41.913Z"
+  },
+  {
+    "fullname": "test01",
+    "email": "skg@yopmail.com",
+    "bloodgroup": "A-",
+    "age": "24",
+    "date": "2025-12-10T13:24:10.522Z"
+  }
+]

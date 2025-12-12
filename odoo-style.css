@@ -1,0 +1,62 @@
+/* Odoo Flow Section */
+.flow-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+    gap: 1rem;
+}
+
+.flow-step {
+    flex: 1;
+    min-width: 200px;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.flow-step:hover {
+    transform: translateY(-5px);
+    border-bottom: 4px solid #714B67; /* Odoo Purple */
+}
+
+.flow-step h4 {
+    color: #714B67;
+    margin: 1rem 0;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #f0e6ed;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.icon-box i {
+    font-size: 1.5rem;
+    color: #714B67;
+}
+
+.arrow {
+    color: #ccc;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .flow-container {
+        flex-direction: column;
+    }
+    .arrow {
+        transform: rotate(90deg);
+        margin: 1rem 0;
+    }
+}
